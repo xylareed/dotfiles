@@ -86,7 +86,17 @@ function parse_git_dirty {
 	fi
 }
 
+# boymoding so i can't have username in the prompt
 export PS1="\[\e[32m\]➜  \[\e[m\]\[\e[36m\]\w\[\e[m\] \[\e[32m\]\`git_exist_fist\`\[\e[31m\]\`parse_git_branch\`\[\e[32m\]\`git_exist_last\`\[\e[33m\]\`parse_git_status\`\[\e[m\] "
 export EDITOR="nvim"
 alias vim="nvim"
 export PAGER="nvimpager"
+alias neofetch="fastfetch"
+
+function imxyla {
+export PS1='\[\e[38;2;160;120;255m\]\u@\h:\[\e[38;2;255;160;160m\]\w \[\e[38;2;160;120;255m\]\$\[\e[0m\] '
+}
+
+# bun
+export BUN_INSTALL="$HOME/.bun"
+export PATH="$BUN_INSTALL/bin:$PATH"
