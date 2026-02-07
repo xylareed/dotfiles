@@ -1,9 +1,12 @@
 return {
 	{
 		'nvim-telescope/telescope.nvim', tag = '0.1.8',
-		dependencies = { 'nvim-lua/plenary.nvim' },
+		dependencies = {
+			'nvim-lua/plenary.nvim',
+			'nvim-telescope/telescope-ui-select.nvim' 
+		},
 		keys = { 
-				{ "<leader><leader>", "<cmd>Telescope find_files<CR>" },
-			},
+			{ "<leader><leader>", "<cmd>Telescope find_files<CR>" },
+		},
 	}
 }
