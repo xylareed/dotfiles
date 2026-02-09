@@ -22,14 +22,5 @@ return {
   	  config = function()
   	    require("config.nvim-cmp")
   	  end,
-  	},
-	{
-      -- WhichKey helps you remember your Neovim keymaps,
-      -- by showing available keybindings in a popup as you type.
-      'folke/which-key.nvim',
-      opts = {
-        preset = 'helix', --'modern', --"classic", --
-        sort = { 'order', 'group', 'manual', 'mod' },
-      },
-    },
+  	}
 }
